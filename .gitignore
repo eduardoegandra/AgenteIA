@@ -1,0 +1,30 @@
+# Ambiente virtual
+venv/
+venv_teste/
+env/
+.venv/
+
+# Variáveis de ambiente (chave de API)
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos gerados pelo agente (testes)
+resultado.txt
+calculo.txt
+resumo_python.txt
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
